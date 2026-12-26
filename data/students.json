@@ -1,0 +1,23 @@
+{
+  "S101": {
+    "name": "Ali",
+    "completed_courses": ["CS101", "CS201", "CS301"],
+    "failed_courses": [],
+    "cgpa": 3.1,
+    "registration_hold": false
+  },
+  "S102": {
+    "name": "Ahmed",
+    "completed_courses": ["CS101", "CS201"],
+    "failed_courses": ["CS301"],
+    "cgpa": 2.4,
+    "registration_hold": false
+  },
+  "S103": {
+    "name": "Sara",
+    "completed_courses": ["CS101", "CS201", "CS301"],
+    "failed_courses": [],
+    "cgpa": 3.5,
+    "registration_hold": true
+  }
+}
